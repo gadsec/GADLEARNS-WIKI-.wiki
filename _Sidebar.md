@@ -8,5 +8,6 @@ GadSec专属个人知识库
 
 ## 日志
 
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+* 2019年2月
+   * [日志2019年2月13日03点24分](https://github.com/gadsec/GADLEARNS-WIKI-/wiki/%E6%97%A5%E5%BF%972019%E5%B9%B42%E6%9C%8813%E6%97%A503%E7%82%B924%E5%88%86)
+* [测试用链接 误点](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
