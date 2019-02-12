@@ -3,6 +3,8 @@ GadSec专属个人知识库
 ##工具
 
 * 渗透工具
+  * 爆破工具
+    * [BrutesPray](https://github.com/gadsec/GADLEARNS-WIKI-/wiki/BrutesPray)
 * 辅助工具
   * 搜索引擎
     * [Shodan](https://github.com/gadsec/GADLEARNS-WIKI-/wiki/Shodan)
