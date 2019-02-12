@@ -1,7 +1,9 @@
 GadSec专属个人知识库
 欢迎回家  
 ##  工具
-
+* 安全工具
+  * 匿名工具
+    * [Tor](https://github.com/gadsec/GADLEARNS-WIKI-/wiki/Tor)
 * 渗透工具
   * 爆破工具
     * [BrutesPray](https://github.com/gadsec/GADLEARNS-WIKI-/wiki/BrutesPray)
