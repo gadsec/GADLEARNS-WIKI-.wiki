@@ -1,5 +1,6 @@
 GadSec专属个人知识库
 欢迎回家  
+## [首页](https://github.com/gadsec/GADLEARNS-WIKI-/wiki)
 ##  工具
 * 安全工具
   * 匿名工具
