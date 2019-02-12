@@ -6,6 +6,7 @@ GadSec专属个人知识库
 * 辅助工具
   * 搜索引擎
     * [Shodan](https://github.com/gadsec/GADLEARNS-WIKI-/wiki/Shodan)
+    * [钟馗之眼 ZoomEye](https://github.com/gadsec/GADLEARNS-WIKI-/wiki/%E9%92%9F%E9%A6%97%E4%B9%8B%E7%9C%BC-ZoomEye)
 
 ## 端口渗透相关
 
