@@ -1,5 +1,12 @@
 GadSec专属个人知识库
 欢迎回家
+##工具
+
+* 渗透工具
+* 辅助工具
+  * 搜索引擎
+    * [Shodan](https://github.com/gadsec/GADLEARNS-WIKI-/wiki/Shodan)
+
 ## 端口渗透相关
 
 * [常见端口渗透](https://github.com/gadsec/GADLEARNS-WIKI-/wiki/%E5%B8%B8%E8%A7%81%E7%AB%AF%E5%8F%A3%E6%B8%97%E9%80%8F)
