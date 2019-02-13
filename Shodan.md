@@ -38,15 +38,15 @@ e.g. shodan host 0.0.0.0
 `shodan search --fields [ip_str/port/org/hostnames] [What_You_Want]`  
 
 * 常用 Shodan 库函数  
-  * shodan.Shodan(key) ：初始化连接API  
-  * Shodan.count(query, facets=None)：返回查询结果数量  
-  * Shodan.host(ip, history=False)：返回一个IP的详细信息  
-  * Shodan.ports()：返回Shodan可查询的端口号  
-  * Shodan.protocols()：返回Shodan可查询的协议  
-  * Shodan.services()：返回Shodan可查询的服务  
-  * Shodan.queries(page=1, sort='timestamp', order='desc')：查询其他用户分享的查询规则  
-  * Shodan.scan(ips, force=False)：使用Shodan进行扫描，ips可以为字符或字典类型  
-  * Shodan.search(query, page=1, limit=None, offset=None, facets=None, minify=True)：查询Shodan数据  
+  * `shodan.Shodan(key) `：初始化连接API  
+  * `Shodan.count(query, facets=None)`：返回查询结果数量  
+  * `Shodan.host(ip, history=False)`：返回一个IP的详细信息  
+  * `Shodan.ports()`：返回Shodan可查询的端口号  
+  * `Shodan.protocols()`：返回Shodan可查询的协议  
+  * `Shodan.services()`：返回Shodan可查询的服务  
+  * `Shodan.queries(page=1, sort='timestamp', order='desc')`：查询其他用户分享的查询规则  
+  * `Shodan.scan(ips, force=False)`：使用Shodan进行扫描，ips可以为字符或字典类型  
+  * `Shodan.search(query, page=1, limit=None, offset=None, facets=None, minify=True)`：查询Shodan数据  
 ## Shodan网页搜索引擎用法
 * 使用搜索过滤  
 如果像前面单纯只使用关键字直接进行搜索，搜索结果可能不尽人意，那么此时我们就需要使用一些特定的命令对搜索结果进行过滤，常见用的过滤命令如下所示：
@@ -83,3 +83,18 @@ e.g. shodan host 0.0.0.0
 
 ## About
 * [文章部分来源](https://blog.csdn.net/wyvbboy/article/details/53463101)
+
+
+## 究极安装大法  
+由于某些平台如Termux、LFW等等无法按照正常方法安装，故出此下策：
+* Linux的场合  
+`apt install` python #安装最新版的python  
+`git clone https://github.com/achillean/shodan-python.git && cd shodan-python` #获取Git库  
+`python setup.py install` #安装。如果显示错误请参照Termux的场合，第四行开始的代码。  
+* Termux的场合  
+`pkg install git`  #安装GIT PS：Linux一般内置了Git，而Termux没有，所以多了这一步  
+`pkg install python`  #安装最新版的python  
+`git clone https://github.com/achillean/shodan-python.git && cd shodan-python` #获取Git库  
+`cd` #为了防止上一步‘&&’后面的命令因不可抗力失效，重新执行这一步。但是又为了防止执行完成之后无法继续执行，所以先回到最开始的位置  
+`cd shodan-python` #接下来重复这一动作  
+`python setup.py install` #进行安装  
