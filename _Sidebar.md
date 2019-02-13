@@ -5,6 +5,8 @@ GadSec专属个人知识库
 * 安全工具
   * 匿名工具
     * [Tor](https://github.com/gadsec/GADLEARNS-WIKI-/wiki/Tor)
+    * [I2P](https://github.com/gadsec/GADLEARNS-WIKI-/wiki/I2P)
+    * [Whonix](https://github.com/gadsec/GADLEARNS-WIKI-/wiki/Whonix)
 * 渗透工具
   * 爆破工具
     * [BrutesPray](https://github.com/gadsec/GADLEARNS-WIKI-/wiki/BrutesPray)
