@@ -13,5 +13,5 @@ I2P 是匿名的覆盖网络 - 在一个网络内部的一个网络。它的目�
 [传送门](http://www.i2pproject.net/zh/about/browser-config)  
 * IRC代理  
 连接至：localhost 6668
-##其他
+## 其他
 * I2P也可以和Tor混合使用哦，只需要在Tor的Firefox界面设置代理即可。
